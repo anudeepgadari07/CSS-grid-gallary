@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS-grid-Gallary</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-areas: 'img1 img2 img3 img4'
+                                 'img1 img5 img6 img7'
+                                 'img8 img5 img9 img10'
+                                 'img11 img12 img13 img10';
+            height: 500px;
+            width: 500px;
+            gap: 5px;
+            place-self: center;
+        }
+        img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+        .img1{
+            grid-area: img1;
+        }
+        .img2{
+            grid-area: img2;
+        }
+        .img3{
+            grid-area: img3;
+        }
+        .img4{
+            grid-area: img4;
+        }
+        .img5{
+            grid-area: img5;
+        }
+        .img6{
+            grid-area: img6;
+        }
+        .img7{
+            grid-area: img7;
+        }
+        .img8{
+            grid-area: img8;
+        }
+        .img9{
+            grid-area: img9;
+        }
+        .img10{
+            grid-area: img10;
+        }
+        .img11{
+            grid-area: img11;
+        }
+        .img12{
+            grid-area: img12;
+        }
+        .img13{
+            grid-area: img13;
+        }
+    </style>
+</head>
+<body>
+    <h1><center>Feel the beauty!!🏎️</center></h1>
+    <div class="container">
+        <img class="img1" src="https://d12d6l12s3d372.cloudfront.net/F1_2022_b9859e6ffa.jpg" alt="">
+        <img class="img2" src="https://www.shutterstock.com/shutterstock/videos/3532824769/thumb/1.jpg?ip=x480" alt="">
+        <img class="img3" src="https://www.racefans.net/wp-content/uploads/2025/05/racefansdotnet-24-05-24-16-10-08-2-2216841056.jpg" alt="">
+        <img class="img4" src="https://wallpapercave.com/wp/wp10068761.jpg" alt="">
+        <img class="img5" src="https://i.pinimg.com/736x/9c/b7/20/9cb720e25234179642a013a1b9166fa3.jpg" alt="">
+        <img class="img6" src="https://thumbs.dreamstime.com/b/formula-race-car-nighttime-grid-start-dramatic-lighting-sleek-white-waits-night-under-bright-stadium-lights-370493696.jpg" alt="">
+        <img class="img7" src="https://c4.wallpaperflare.com/wallpaper/755/188/998/formula-1-world-champion-lewis-hamilton-mercedes-benz-wallpaper-thumb.jpg" alt="">
+        <img class="img8" src="https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:675/plain/https://s3-newsifier.ams3.digitaloceanspaces.com/gpblog.com/images/2025-03/cb838623265b47bf00e4022968c244aaa9bbd4bd.jpg@webp" alt="">
+        <img class="img9" src="https://wallpapers.com/images/thumbnail/pixel-3-grid-autosport-background-ovxta15xlu91erys.webp" alt="">
+        <img class="img10" src="https://www.shutterstock.com/shutterstock/videos/3571142795/thumb/5.jpg?ip=x480" alt="">
+        <img class="img11" src="https://e0.365dm.com/22/02/768x432/skysports-red-bull-2022-f1_5668086.jpg?20220209164028" alt="">
+        <img class="img12" src="https://e1.pxfuel.com/desktop-wallpaper/283/330/desktop-wallpaper-ferrari-car-speedometer-high-res-android-tachometer.jpg" alt="">
+        <img class="img13" src="https://www.carandbike.com/_next/image?url=https%3A%2F%2Fimages.carandbike.com%2Fcms%2Farticles%2F3201703%2FFerrari_F1_75_Carlos_Sainz_Spa_Francorchamps_Belgian_GP_2022_08_27_T15_41_23_370_Z_22b9d33975.jpeg&w=3840&q=75" alt="">
+    </div>
+    
+</body>
+</html>
